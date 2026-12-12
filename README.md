@@ -85,7 +85,7 @@ This project is compliant with version 3.3 of the [_REUSE Specification_]. See
 copyright notices of individual files for more details on copyright and
 licensing information.
 
-[ci-badge]: https://img.shields.io/github/actions/workflow/status/sorairolake/csscolorparser-zig/CI.yaml?branch=develop&style=for-the-badge&logo=github&label=CI
+[ci-badge]: https://img.shields.io/github/actions/workflow/status/sorairolake/csscolorparser-zig/ci.yaml?branch=develop&style=for-the-badge&logo=github&label=CI
 [ci-url]: https://github.com/sorairolake/csscolorparser-zig/actions?query=branch%3Adevelop+workflow%3ACI++
 [Zig]: https://ziglang.org/
 [CSS Color Module Level 4]: https://www.w3.org/TR/css-color-4/
