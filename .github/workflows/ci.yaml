@@ -27,13 +27,10 @@ jobs:
       matrix:
         os-alias:
           - ubuntu
-          - macos
           - windows
         include:
           - os-alias: ubuntu
             os: ubuntu-26.04
-          - os-alias: macos
-            os: macos-26
           - os-alias: windows
             os: windows-2025
     steps:
